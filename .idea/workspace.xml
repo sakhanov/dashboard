@@ -5,8 +5,6 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ebf6d206-b141-4026-a17c-dec4f64f6aaa" name="Default Changelist" comment="Протестирована градиентая оптимизация">
-      <change afterPath="$PROJECT_DIR$/AnaliticStrategy/TestStrategy/GigaCode.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/AnaliticStrategy/TestStrategy/TestEmaMoving.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -35,6 +33,12 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PUSH_TAGS">
+      <GitPushTagMode>
+        <option name="argument" value="--tags" />
+        <option name="title" value="All" />
+      </GitPushTagMode>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -296,7 +300,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797791520975</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Протестирована градиентая оптимизация">
+      <option name="closed" value="true" />
+      <created>1798218818747</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798218818747</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="ToolWindowManager">
